@@ -1,0 +1,10 @@
+{
+  "entries": [
+    {
+      "path": "Common-Template/setup/.agents/skills",
+      "include_only": [
+        "commit-progression-changelog-builder"
+      ]
+    }
+  ]
+}
