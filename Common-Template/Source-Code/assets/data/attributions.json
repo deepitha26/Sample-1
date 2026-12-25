@@ -1,0 +1,42 @@
+{
+  "version": "2.0.0",
+  "audioDisclosure": "All 20 rhyme tracks (10 English + 10 Tamil), 7+ instrument samples, 10 animal sounds, and 6 bird calls are original gentle PCM WAV files synthesized locally via tool/generate_assets.mjs (CC0 / Project Authors). Zero copyrighted recordings are used. Real sung vocals (especially native Tamil voice recordings) are recommended as a future upgrade.",
+  "items": [
+    {
+      "id": "english_rhymes",
+      "title": "10 English Nursery Rhymes",
+      "category": "rhymes",
+      "lyricSource": "Public Domain traditional English rhymes (Twinkle, Baa Baa, Humpty Dumpty, Jack & Jill, Mary Had a Little Lamb, Row Your Boat, Hickory Dickory Dock, Old MacDonald, Rain Rain Go Away, Wheels on the Bus)",
+      "audioSource": "Original gentle instrumental melody WAVs (CC0, tool/generate_assets.mjs)",
+      "illustrationSource": "Original pastel geometric thumbnails (CC0, tool/generate_assets.mjs)",
+      "reviewStatus": "Public domain lyrics verified; instrumental audio only"
+    },
+    {
+      "id": "tamil_rhymes",
+      "title": "10 Tamil Nursery Rhymes",
+      "category": "rhymes",
+      "lyricSource": "Traditional Tamil nursery rhymes (நிலா நிலா ஓடி வா, ஆனை ஆனை அழகர் யானை, கை வீசம்மா கை வீசு, மழையே மழையே வா வா, காக்கா காக்கா, அம்மா இங்கே வா வா, சாய்ந்தாடம்மா சாய்ந்தாடு, தோசையம்மா தோசை, பட்டம் பட்டம், பூனைக்கு மீசை)",
+      "audioSource": "Original gentle instrumental melody WAVs (CC0, tool/generate_assets.mjs)",
+      "illustrationSource": "Original pastel geometric thumbnails (CC0, tool/generate_assets.mjs)",
+      "reviewStatus": "Native Tamil speaker review & vocal recording recommended before publishing"
+    },
+    {
+      "id": "sfx_collection",
+      "title": "Instruments (7+), Animals (10), Birds (6)",
+      "category": "audio",
+      "lyricSource": "N/A",
+      "audioSource": "Original synthesized toddler-safe WAVs peak-capped <= 0.72 (CC0, tool/generate_assets.mjs)",
+      "illustrationSource": "Original Flutter CustomPainter vector characters & illustrations",
+      "reviewStatus": "Complete & verified offline"
+    },
+    {
+      "id": "noto_sans_tamil",
+      "title": "Noto Sans Tamil Font (Regular, Medium, Bold)",
+      "category": "font",
+      "lyricSource": "Google / Noto Fonts Project",
+      "audioSource": "N/A",
+      "illustrationSource": "SIL Open Font License 1.1 (assets/fonts/NotoSansTamil-OFL.txt)",
+      "reviewStatus": "License bundled offline"
+    }
+  ]
+}

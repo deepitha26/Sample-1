@@ -1,0 +1,2503 @@
+{
+  "generatedBy": "tool/generate_assets.mjs",
+  "sampleRateHz": 16000,
+  "note": "Original instrumental melody WAVs synthesized from independent scores for all 20 rhymes (10 English + 10 Tamil). Karaoke timings match actual WAV durations exactly.",
+  "instruments": {
+    "piano": 720,
+    "drums": 420,
+    "drum": 420,
+    "guitar": 780,
+    "flute": 720,
+    "xylophone": 560,
+    "bells": 760,
+    "bell": 760,
+    "tambourine": 440,
+    "shaker": 440,
+    "clap": 240,
+    "beat_tick": 120,
+    "chime_yay": 680,
+    "soft_try": 280
+  },
+  "animals": {
+    "elephant": 720,
+    "lion": 780,
+    "rabbit": 460,
+    "monkey": 680,
+    "cow": 850,
+    "cat": 620,
+    "dog": 560,
+    "duck": 560,
+    "penguin": 520,
+    "butterfly": 550
+  },
+  "birds": {
+    "parrot": 620,
+    "peacock": 720,
+    "sparrow": 520,
+    "crow": 620,
+    "owl": 740,
+    "pigeon": 680
+  },
+  "rhymes": {
+    "en_twinkle": {
+      "language": "en",
+      "audioAsset": "audio/rhymes/en_twinkle.wav",
+      "durationMs": 22430,
+      "lines": [
+        {
+          "text": "Twinkle, twinkle, little star,",
+          "startMs": 350,
+          "endMs": 5567,
+          "words": [
+            {
+              "text": "Twinkle,",
+              "startMs": 350,
+              "endMs": 1654
+            },
+            {
+              "text": "twinkle,",
+              "startMs": 1654,
+              "endMs": 2959
+            },
+            {
+              "text": "little",
+              "startMs": 2959,
+              "endMs": 4263
+            },
+            {
+              "text": "star,",
+              "startMs": 4263,
+              "endMs": 5567
+            }
+          ]
+        },
+        {
+          "text": "How I wonder what you are!",
+          "startMs": 5787,
+          "endMs": 11005,
+          "words": [
+            {
+              "text": "How",
+              "startMs": 5787,
+              "endMs": 6440
+            },
+            {
+              "text": "I",
+              "startMs": 6440,
+              "endMs": 7092
+            },
+            {
+              "text": "wonder",
+              "startMs": 7092,
+              "endMs": 8396
+            },
+            {
+              "text": "what",
+              "startMs": 8396,
+              "endMs": 9048
+            },
+            {
+              "text": "you",
+              "startMs": 9048,
+              "endMs": 9700
+            },
+            {
+              "text": "are!",
+              "startMs": 9700,
+              "endMs": 11005
+            }
+          ]
+        },
+        {
+          "text": "Up above the world so high,",
+          "startMs": 11225,
+          "endMs": 16442,
+          "words": [
+            {
+              "text": "Up",
+              "startMs": 11225,
+              "endMs": 11877
+            },
+            {
+              "text": "above",
+              "startMs": 11877,
+              "endMs": 13181
+            },
+            {
+              "text": "the",
+              "startMs": 13181,
+              "endMs": 13833
+            },
+            {
+              "text": "world",
+              "startMs": 13833,
+              "endMs": 14486
+            },
+            {
+              "text": "so",
+              "startMs": 14486,
+              "endMs": 15138
+            },
+            {
+              "text": "high,",
+              "startMs": 15138,
+              "endMs": 16442
+            }
+          ]
+        },
+        {
+          "text": "Like a diamond in the sky.",
+          "startMs": 16662,
+          "endMs": 21880,
+          "words": [
+            {
+              "text": "Like",
+              "startMs": 16662,
+              "endMs": 17314
+            },
+            {
+              "text": "a",
+              "startMs": 17314,
+              "endMs": 17967
+            },
+            {
+              "text": "diamond",
+              "startMs": 17967,
+              "endMs": 19271
+            },
+            {
+              "text": "in",
+              "startMs": 19271,
+              "endMs": 19923
+            },
+            {
+              "text": "the",
+              "startMs": 19923,
+              "endMs": 20575
+            },
+            {
+              "text": "sky.",
+              "startMs": 20575,
+              "endMs": 21880
+            }
+          ]
+        }
+      ]
+    },
+    "en_baa_baa": {
+      "language": "en",
+      "audioAsset": "audio/rhymes/en_baa_baa.wav",
+      "durationMs": 11560,
+      "lines": [
+        {
+          "text": "Baa, baa, black sheep,",
+          "startMs": 350,
+          "endMs": 2850,
+          "words": [
+            {
+              "text": "Baa,",
+              "startMs": 350,
+              "endMs": 975
+            },
+            {
+              "text": "baa,",
+              "startMs": 975,
+              "endMs": 1600
+            },
+            {
+              "text": "black",
+              "startMs": 1600,
+              "endMs": 2225
+            },
+            {
+              "text": "sheep,",
+              "startMs": 2225,
+              "endMs": 2850
+            }
+          ]
+        },
+        {
+          "text": "Have you any wool?",
+          "startMs": 3070,
+          "endMs": 5570,
+          "words": [
+            {
+              "text": "Have",
+              "startMs": 3070,
+              "endMs": 3383
+            },
+            {
+              "text": "you",
+              "startMs": 3383,
+              "endMs": 3695
+            },
+            {
+              "text": "any",
+              "startMs": 3695,
+              "endMs": 4320
+            },
+            {
+              "text": "wool?",
+              "startMs": 4320,
+              "endMs": 5570
+            }
+          ]
+        },
+        {
+          "text": "Yes sir, yes sir,",
+          "startMs": 5790,
+          "endMs": 8290,
+          "words": [
+            {
+              "text": "Yes",
+              "startMs": 5790,
+              "endMs": 6415
+            },
+            {
+              "text": "sir,",
+              "startMs": 6415,
+              "endMs": 7040
+            },
+            {
+              "text": "yes",
+              "startMs": 7040,
+              "endMs": 7665
+            },
+            {
+              "text": "sir,",
+              "startMs": 7665,
+              "endMs": 8290
+            }
+          ]
+        },
+        {
+          "text": "Three bags full!",
+          "startMs": 8510,
+          "endMs": 11010,
+          "words": [
+            {
+              "text": "Three",
+              "startMs": 8510,
+              "endMs": 9135
+            },
+            {
+              "text": "bags",
+              "startMs": 9135,
+              "endMs": 9760
+            },
+            {
+              "text": "full!",
+              "startMs": 9760,
+              "endMs": 11010
+            }
+          ]
+        }
+      ]
+    },
+    "en_humpty": {
+      "language": "en",
+      "audioAsset": "audio/rhymes/en_humpty.wav",
+      "durationMs": 17820,
+      "lines": [
+        {
+          "text": "Humpty Dumpty sat on a wall,",
+          "startMs": 350,
+          "endMs": 4310,
+          "words": [
+            {
+              "text": "Humpty",
+              "startMs": 350,
+              "endMs": 1250
+            },
+            {
+              "text": "Dumpty",
+              "startMs": 1250,
+              "endMs": 2150
+            },
+            {
+              "text": "sat",
+              "startMs": 2150,
+              "endMs": 2630
+            },
+            {
+              "text": "on",
+              "startMs": 2630,
+              "endMs": 3110
+            },
+            {
+              "text": "a",
+              "startMs": 3110,
+              "endMs": 3410
+            },
+            {
+              "text": "wall,",
+              "startMs": 3410,
+              "endMs": 4310
+            }
+          ]
+        },
+        {
+          "text": "Humpty Dumpty had a great fall.",
+          "startMs": 4530,
+          "endMs": 8730,
+          "words": [
+            {
+              "text": "Humpty",
+              "startMs": 4530,
+              "endMs": 5430
+            },
+            {
+              "text": "Dumpty",
+              "startMs": 5430,
+              "endMs": 6330
+            },
+            {
+              "text": "had",
+              "startMs": 6330,
+              "endMs": 6810
+            },
+            {
+              "text": "a",
+              "startMs": 6810,
+              "endMs": 7170
+            },
+            {
+              "text": "great",
+              "startMs": 7170,
+              "endMs": 7770
+            },
+            {
+              "text": "fall.",
+              "startMs": 7770,
+              "endMs": 8730
+            }
+          ]
+        },
+        {
+          "text": "All the king’s horses and all the king’s men,",
+          "startMs": 8950,
+          "endMs": 13090,
+          "words": [
+            {
+              "text": "All",
+              "startMs": 8950,
+              "endMs": 9370
+            },
+            {
+              "text": "the",
+              "startMs": 9370,
+              "endMs": 9670
+            },
+            {
+              "text": "king’s",
+              "startMs": 9670,
+              "endMs": 10090
+            },
+            {
+              "text": "horses",
+              "startMs": 10090,
+              "endMs": 10870
+            },
+            {
+              "text": "and",
+              "startMs": 10870,
+              "endMs": 11170
+            },
+            {
+              "text": "all",
+              "startMs": 11170,
+              "endMs": 11590
+            },
+            {
+              "text": "the",
+              "startMs": 11590,
+              "endMs": 11890
+            },
+            {
+              "text": "king’s",
+              "startMs": 11890,
+              "endMs": 12250
+            },
+            {
+              "text": "men,",
+              "startMs": 12250,
+              "endMs": 13090
+            }
+          ]
+        },
+        {
+          "text": "Couldn’t put Humpty together again!",
+          "startMs": 13310,
+          "endMs": 17270,
+          "words": [
+            {
+              "text": "Couldn’t",
+              "startMs": 13310,
+              "endMs": 14090
+            },
+            {
+              "text": "put",
+              "startMs": 14090,
+              "endMs": 14510
+            },
+            {
+              "text": "Humpty",
+              "startMs": 14510,
+              "endMs": 15350
+            },
+            {
+              "text": "together",
+              "startMs": 15350,
+              "endMs": 16070
+            },
+            {
+              "text": "again!",
+              "startMs": 16070,
+              "endMs": 17270
+            }
+          ]
+        }
+      ]
+    },
+    "en_jack_jill": {
+      "language": "en",
+      "audioAsset": "audio/rhymes/en_jack_jill.wav",
+      "durationMs": 15282,
+      "lines": [
+        {
+          "text": "Jack and Jill went up the hill,",
+          "startMs": 350,
+          "endMs": 3850,
+          "words": [
+            {
+              "text": "Jack",
+              "startMs": 350,
+              "endMs": 906
+            },
+            {
+              "text": "and",
+              "startMs": 906,
+              "endMs": 1239
+            },
+            {
+              "text": "Jill",
+              "startMs": 1239,
+              "endMs": 1794
+            },
+            {
+              "text": "went",
+              "startMs": 1794,
+              "endMs": 2183
+            },
+            {
+              "text": "up",
+              "startMs": 2183,
+              "endMs": 2628
+            },
+            {
+              "text": "the",
+              "startMs": 2628,
+              "endMs": 2961
+            },
+            {
+              "text": "hill,",
+              "startMs": 2961,
+              "endMs": 3850
+            }
+          ]
+        },
+        {
+          "text": "To fetch a pail of water.",
+          "startMs": 4070,
+          "endMs": 7348,
+          "words": [
+            {
+              "text": "To",
+              "startMs": 4070,
+              "endMs": 4403
+            },
+            {
+              "text": "fetch",
+              "startMs": 4403,
+              "endMs": 4903
+            },
+            {
+              "text": "a",
+              "startMs": 4903,
+              "endMs": 5237
+            },
+            {
+              "text": "pail",
+              "startMs": 5237,
+              "endMs": 5792
+            },
+            {
+              "text": "of",
+              "startMs": 5792,
+              "endMs": 6126
+            },
+            {
+              "text": "water.",
+              "startMs": 6126,
+              "endMs": 7348
+            }
+          ]
+        },
+        {
+          "text": "Jack fell down and broke his crown,",
+          "startMs": 7568,
+          "endMs": 11012,
+          "words": [
+            {
+              "text": "Jack",
+              "startMs": 7568,
+              "endMs": 8123
+            },
+            {
+              "text": "fell",
+              "startMs": 8123,
+              "endMs": 8457
+            },
+            {
+              "text": "down",
+              "startMs": 8457,
+              "endMs": 8957
+            },
+            {
+              "text": "and",
+              "startMs": 8957,
+              "endMs": 9290
+            },
+            {
+              "text": "broke",
+              "startMs": 9290,
+              "endMs": 9790
+            },
+            {
+              "text": "his",
+              "startMs": 9790,
+              "endMs": 10123
+            },
+            {
+              "text": "crown,",
+              "startMs": 10123,
+              "endMs": 11012
+            }
+          ]
+        },
+        {
+          "text": "And Jill came tumbling after!",
+          "startMs": 11232,
+          "endMs": 14732,
+          "words": [
+            {
+              "text": "And",
+              "startMs": 11232,
+              "endMs": 11566
+            },
+            {
+              "text": "Jill",
+              "startMs": 11566,
+              "endMs": 12066
+            },
+            {
+              "text": "came",
+              "startMs": 12066,
+              "endMs": 12454
+            },
+            {
+              "text": "tumbling",
+              "startMs": 12454,
+              "endMs": 13232
+            },
+            {
+              "text": "after!",
+              "startMs": 13232,
+              "endMs": 14732
+            }
+          ]
+        }
+      ]
+    },
+    "en_mary_lamb": {
+      "language": "en",
+      "audioAsset": "audio/rhymes/en_mary_lamb.wav",
+      "durationMs": 20234,
+      "lines": [
+        {
+          "text": "Mary had a little lamb,",
+          "startMs": 350,
+          "endMs": 5248,
+          "words": [
+            {
+              "text": "Mary",
+              "startMs": 350,
+              "endMs": 1574
+            },
+            {
+              "text": "had",
+              "startMs": 1574,
+              "endMs": 2187
+            },
+            {
+              "text": "a",
+              "startMs": 2187,
+              "endMs": 2799
+            },
+            {
+              "text": "little",
+              "startMs": 2799,
+              "endMs": 4023
+            },
+            {
+              "text": "lamb,",
+              "startMs": 4023,
+              "endMs": 5248
+            }
+          ]
+        },
+        {
+          "text": "Little lamb, little lamb.",
+          "startMs": 5468,
+          "endMs": 10366,
+          "words": [
+            {
+              "text": "Little",
+              "startMs": 5468,
+              "endMs": 6692
+            },
+            {
+              "text": "lamb,",
+              "startMs": 6692,
+              "endMs": 7917
+            },
+            {
+              "text": "little",
+              "startMs": 7917,
+              "endMs": 9141
+            },
+            {
+              "text": "lamb.",
+              "startMs": 9141,
+              "endMs": 10366
+            }
+          ]
+        },
+        {
+          "text": "Mary had a little lamb,",
+          "startMs": 10586,
+          "endMs": 15178,
+          "words": [
+            {
+              "text": "Mary",
+              "startMs": 10586,
+              "endMs": 11810
+            },
+            {
+              "text": "had",
+              "startMs": 11810,
+              "endMs": 12423
+            },
+            {
+              "text": "a",
+              "startMs": 12423,
+              "endMs": 13035
+            },
+            {
+              "text": "little",
+              "startMs": 13035,
+              "endMs": 14259
+            },
+            {
+              "text": "lamb,",
+              "startMs": 14259,
+              "endMs": 15178
+            }
+          ]
+        },
+        {
+          "text": "Its fleece was white as snow!",
+          "startMs": 15398,
+          "endMs": 19683,
+          "words": [
+            {
+              "text": "Its",
+              "startMs": 15398,
+              "endMs": 15888
+            },
+            {
+              "text": "fleece",
+              "startMs": 15888,
+              "endMs": 16500
+            },
+            {
+              "text": "was",
+              "startMs": 16500,
+              "endMs": 17112
+            },
+            {
+              "text": "white",
+              "startMs": 17112,
+              "endMs": 17724
+            },
+            {
+              "text": "as",
+              "startMs": 17724,
+              "endMs": 18337
+            },
+            {
+              "text": "snow!",
+              "startMs": 18337,
+              "endMs": 19683
+            }
+          ]
+        }
+      ]
+    },
+    "en_row_boat": {
+      "language": "en",
+      "audioAsset": "audio/rhymes/en_row_boat.wav",
+      "durationMs": 14229,
+      "lines": [
+        {
+          "text": "Row, row, row your boat,",
+          "startMs": 350,
+          "endMs": 3638,
+          "words": [
+            {
+              "text": "Row,",
+              "startMs": 350,
+              "endMs": 1158
+            },
+            {
+              "text": "row,",
+              "startMs": 1158,
+              "endMs": 1965
+            },
+            {
+              "text": "row",
+              "startMs": 1965,
+              "endMs": 2485
+            },
+            {
+              "text": "your",
+              "startMs": 2485,
+              "endMs": 2773
+            },
+            {
+              "text": "boat,",
+              "startMs": 2773,
+              "endMs": 3638
+            }
+          ]
+        },
+        {
+          "text": "Gently down the stream.",
+          "startMs": 3858,
+          "endMs": 6858,
+          "words": [
+            {
+              "text": "Gently",
+              "startMs": 3858,
+              "endMs": 4666
+            },
+            {
+              "text": "down",
+              "startMs": 4666,
+              "endMs": 5185
+            },
+            {
+              "text": "the",
+              "startMs": 5185,
+              "endMs": 5474
+            },
+            {
+              "text": "stream.",
+              "startMs": 5474,
+              "endMs": 6858
+            }
+          ]
+        },
+        {
+          "text": "Merrily, merrily, merrily, merrily,",
+          "startMs": 7078,
+          "endMs": 10402,
+          "words": [
+            {
+              "text": "Merrily,",
+              "startMs": 7078,
+              "endMs": 7909
+            },
+            {
+              "text": "merrily,",
+              "startMs": 7909,
+              "endMs": 8740
+            },
+            {
+              "text": "merrily,",
+              "startMs": 8740,
+              "endMs": 9571
+            },
+            {
+              "text": "merrily,",
+              "startMs": 9571,
+              "endMs": 10402
+            }
+          ]
+        },
+        {
+          "text": "Life is but a dream!",
+          "startMs": 10622,
+          "endMs": 13679,
+          "words": [
+            {
+              "text": "Life",
+              "startMs": 10622,
+              "endMs": 11170
+            },
+            {
+              "text": "is",
+              "startMs": 11170,
+              "endMs": 11458
+            },
+            {
+              "text": "but",
+              "startMs": 11458,
+              "endMs": 12006
+            },
+            {
+              "text": "a",
+              "startMs": 12006,
+              "endMs": 12295
+            },
+            {
+              "text": "dream!",
+              "startMs": 12295,
+              "endMs": 13679
+            }
+          ]
+        }
+      ]
+    },
+    "en_hickory": {
+      "language": "en",
+      "audioAsset": "audio/rhymes/en_hickory.wav",
+      "durationMs": 15031,
+      "lines": [
+        {
+          "text": "Hickory, dickory, dock!",
+          "startMs": 350,
+          "endMs": 3526,
+          "words": [
+            {
+              "text": "Hickory,",
+              "startMs": 350,
+              "endMs": 1409
+            },
+            {
+              "text": "dickory,",
+              "startMs": 1409,
+              "endMs": 2468
+            },
+            {
+              "text": "dock!",
+              "startMs": 2468,
+              "endMs": 3526
+            }
+          ]
+        },
+        {
+          "text": "The mouse ran up the clock.",
+          "startMs": 3746,
+          "endMs": 6805,
+          "words": [
+            {
+              "text": "The",
+              "startMs": 3746,
+              "endMs": 4099
+            },
+            {
+              "text": "mouse",
+              "startMs": 4099,
+              "endMs": 4570
+            },
+            {
+              "text": "ran",
+              "startMs": 4570,
+              "endMs": 5041
+            },
+            {
+              "text": "up",
+              "startMs": 5041,
+              "endMs": 5452
+            },
+            {
+              "text": "the",
+              "startMs": 5452,
+              "endMs": 5805
+            },
+            {
+              "text": "clock.",
+              "startMs": 5805,
+              "endMs": 6805
+            }
+          ]
+        },
+        {
+          "text": "The clock struck one, the mouse ran down,",
+          "startMs": 7025,
+          "endMs": 10849,
+          "words": [
+            {
+              "text": "The",
+              "startMs": 7025,
+              "endMs": 7378
+            },
+            {
+              "text": "clock",
+              "startMs": 7378,
+              "endMs": 7790
+            },
+            {
+              "text": "struck",
+              "startMs": 7790,
+              "endMs": 8202
+            },
+            {
+              "text": "one,",
+              "startMs": 8202,
+              "endMs": 8908
+            },
+            {
+              "text": "the",
+              "startMs": 8908,
+              "endMs": 9202
+            },
+            {
+              "text": "mouse",
+              "startMs": 9202,
+              "endMs": 9614
+            },
+            {
+              "text": "ran",
+              "startMs": 9614,
+              "endMs": 10025
+            },
+            {
+              "text": "down,",
+              "startMs": 10025,
+              "endMs": 10849
+            }
+          ]
+        },
+        {
+          "text": "Hickory, dickory, dock!",
+          "startMs": 11069,
+          "endMs": 14481,
+          "words": [
+            {
+              "text": "Hickory,",
+              "startMs": 11069,
+              "endMs": 12128
+            },
+            {
+              "text": "dickory,",
+              "startMs": 12128,
+              "endMs": 13186
+            },
+            {
+              "text": "dock!",
+              "startMs": 13186,
+              "endMs": 14481
+            }
+          ]
+        }
+      ]
+    },
+    "en_old_macdonald": {
+      "language": "en",
+      "audioAsset": "audio/rhymes/en_old_macdonald.wav",
+      "durationMs": 14887,
+      "lines": [
+        {
+          "text": "Old MacDonald had a farm,",
+          "startMs": 350,
+          "endMs": 4100,
+          "words": [
+            {
+              "text": "Old",
+              "startMs": 350,
+              "endMs": 869
+            },
+            {
+              "text": "MacDonald",
+              "startMs": 869,
+              "endMs": 2254
+            },
+            {
+              "text": "had",
+              "startMs": 2254,
+              "endMs": 2715
+            },
+            {
+              "text": "a",
+              "startMs": 2715,
+              "endMs": 3119
+            },
+            {
+              "text": "farm,",
+              "startMs": 3119,
+              "endMs": 4100
+            }
+          ]
+        },
+        {
+          "text": "E-I-E-I-O!",
+          "startMs": 4320,
+          "endMs": 7378,
+          "words": [
+            {
+              "text": "E-I-",
+              "startMs": 4320,
+              "endMs": 5243
+            },
+            {
+              "text": "E-I-",
+              "startMs": 5243,
+              "endMs": 6166
+            },
+            {
+              "text": "O!",
+              "startMs": 6166,
+              "endMs": 7378
+            }
+          ]
+        },
+        {
+          "text": "And on his farm he had a duck,",
+          "startMs": 7598,
+          "endMs": 11232,
+          "words": [
+            {
+              "text": "And",
+              "startMs": 7598,
+              "endMs": 7944
+            },
+            {
+              "text": "on",
+              "startMs": 7944,
+              "endMs": 8405
+            },
+            {
+              "text": "his",
+              "startMs": 8405,
+              "endMs": 8752
+            },
+            {
+              "text": "farm",
+              "startMs": 8752,
+              "endMs": 9213
+            },
+            {
+              "text": "he",
+              "startMs": 9213,
+              "endMs": 9559
+            },
+            {
+              "text": "had",
+              "startMs": 9559,
+              "endMs": 10021
+            },
+            {
+              "text": "a",
+              "startMs": 10021,
+              "endMs": 10367
+            },
+            {
+              "text": "duck,",
+              "startMs": 10367,
+              "endMs": 11232
+            }
+          ]
+        },
+        {
+          "text": "Quack quack! E-I-E-I-O!",
+          "startMs": 11452,
+          "endMs": 14337,
+          "words": [
+            {
+              "text": "Quack",
+              "startMs": 11452,
+              "endMs": 11856
+            },
+            {
+              "text": "quack!",
+              "startMs": 11856,
+              "endMs": 12260
+            },
+            {
+              "text": "E-I-",
+              "startMs": 12260,
+              "endMs": 13068
+            },
+            {
+              "text": "E-I-O!",
+              "startMs": 13068,
+              "endMs": 14337
+            }
+          ]
+        }
+      ]
+    },
+    "en_rain_rain": {
+      "language": "en",
+      "audioAsset": "audio/rhymes/en_rain_rain.wav",
+      "durationMs": 15582,
+      "lines": [
+        {
+          "text": "Rain, rain, go away,",
+          "startMs": 350,
+          "endMs": 3546,
+          "words": [
+            {
+              "text": "Rain,",
+              "startMs": 350,
+              "endMs": 1002
+            },
+            {
+              "text": "rain,",
+              "startMs": 1002,
+              "endMs": 1654
+            },
+            {
+              "text": "go",
+              "startMs": 1654,
+              "endMs": 2111
+            },
+            {
+              "text": "away,",
+              "startMs": 2111,
+              "endMs": 3546
+            }
+          ]
+        },
+        {
+          "text": "Come again another day.",
+          "startMs": 3766,
+          "endMs": 7483,
+          "words": [
+            {
+              "text": "Come",
+              "startMs": 3766,
+              "endMs": 4222
+            },
+            {
+              "text": "again",
+              "startMs": 4222,
+              "endMs": 5070
+            },
+            {
+              "text": "another",
+              "startMs": 5070,
+              "endMs": 6309
+            },
+            {
+              "text": "day.",
+              "startMs": 6309,
+              "endMs": 7483
+            }
+          ]
+        },
+        {
+          "text": "Little children want to play,",
+          "startMs": 7703,
+          "endMs": 11551,
+          "words": [
+            {
+              "text": "Little",
+              "startMs": 7703,
+              "endMs": 8616
+            },
+            {
+              "text": "children",
+              "startMs": 8616,
+              "endMs": 9529
+            },
+            {
+              "text": "want",
+              "startMs": 9529,
+              "endMs": 10051
+            },
+            {
+              "text": "to",
+              "startMs": 10051,
+              "endMs": 10507
+            },
+            {
+              "text": "play,",
+              "startMs": 10507,
+              "endMs": 11551
+            }
+          ]
+        },
+        {
+          "text": "Rain, rain, go away!",
+          "startMs": 11771,
+          "endMs": 15032,
+          "words": [
+            {
+              "text": "Rain,",
+              "startMs": 11771,
+              "endMs": 12423
+            },
+            {
+              "text": "rain,",
+              "startMs": 12423,
+              "endMs": 13075
+            },
+            {
+              "text": "go",
+              "startMs": 13075,
+              "endMs": 13597
+            },
+            {
+              "text": "away!",
+              "startMs": 13597,
+              "endMs": 15032
+            }
+          ]
+        }
+      ]
+    },
+    "en_wheels_bus": {
+      "language": "en",
+      "audioAsset": "audio/rhymes/en_wheels_bus.wav",
+      "durationMs": 14727,
+      "lines": [
+        {
+          "text": "The wheels on the bus go round and round,",
+          "startMs": 350,
+          "endMs": 4183,
+          "words": [
+            {
+              "text": "The",
+              "startMs": 350,
+              "endMs": 683
+            },
+            {
+              "text": "wheels",
+              "startMs": 683,
+              "endMs": 1183
+            },
+            {
+              "text": "on",
+              "startMs": 1183,
+              "endMs": 1461
+            },
+            {
+              "text": "the",
+              "startMs": 1461,
+              "endMs": 1739
+            },
+            {
+              "text": "bus",
+              "startMs": 1739,
+              "endMs": 2183
+            },
+            {
+              "text": "go",
+              "startMs": 2183,
+              "endMs": 2572
+            },
+            {
+              "text": "round",
+              "startMs": 2572,
+              "endMs": 3072
+            },
+            {
+              "text": "and",
+              "startMs": 3072,
+              "endMs": 3406
+            },
+            {
+              "text": "round,",
+              "startMs": 3406,
+              "endMs": 4183
+            }
+          ]
+        },
+        {
+          "text": "Round and round, round and round.",
+          "startMs": 4403,
+          "endMs": 7459,
+          "words": [
+            {
+              "text": "Round",
+              "startMs": 4403,
+              "endMs": 4848
+            },
+            {
+              "text": "and",
+              "startMs": 4848,
+              "endMs": 5181
+            },
+            {
+              "text": "round,",
+              "startMs": 5181,
+              "endMs": 5848
+            },
+            {
+              "text": "round",
+              "startMs": 5848,
+              "endMs": 6292
+            },
+            {
+              "text": "and",
+              "startMs": 6292,
+              "endMs": 6626
+            },
+            {
+              "text": "round.",
+              "startMs": 6626,
+              "endMs": 7459
+            }
+          ]
+        },
+        {
+          "text": "The wheels on the bus go round and round,",
+          "startMs": 7679,
+          "endMs": 11457,
+          "words": [
+            {
+              "text": "The",
+              "startMs": 7679,
+              "endMs": 8012
+            },
+            {
+              "text": "wheels",
+              "startMs": 8012,
+              "endMs": 8512
+            },
+            {
+              "text": "on",
+              "startMs": 8512,
+              "endMs": 8790
+            },
+            {
+              "text": "the",
+              "startMs": 8790,
+              "endMs": 9068
+            },
+            {
+              "text": "bus",
+              "startMs": 9068,
+              "endMs": 9512
+            },
+            {
+              "text": "go",
+              "startMs": 9512,
+              "endMs": 9901
+            },
+            {
+              "text": "round",
+              "startMs": 9901,
+              "endMs": 10401
+            },
+            {
+              "text": "and",
+              "startMs": 10401,
+              "endMs": 10734
+            },
+            {
+              "text": "round,",
+              "startMs": 10734,
+              "endMs": 11457
+            }
+          ]
+        },
+        {
+          "text": "All through the town!",
+          "startMs": 11677,
+          "endMs": 14177,
+          "words": [
+            {
+              "text": "All",
+              "startMs": 11677,
+              "endMs": 12121
+            },
+            {
+              "text": "through",
+              "startMs": 12121,
+              "endMs": 12566
+            },
+            {
+              "text": "the",
+              "startMs": 12566,
+              "endMs": 12954
+            },
+            {
+              "text": "town!",
+              "startMs": 12954,
+              "endMs": 14177
+            }
+          ]
+        }
+      ]
+    },
+    "ta_nila_nila": {
+      "language": "ta",
+      "audioAsset": "audio/rhymes/ta_nila_nila.wav",
+      "durationMs": 20432,
+      "lines": [
+        {
+          "text": "நிலா நிலா ஓடி வா,",
+          "startMs": 350,
+          "endMs": 5303,
+          "words": [
+            {
+              "text": "நிலா",
+              "startMs": 350,
+              "endMs": 1606
+            },
+            {
+              "text": "நிலா",
+              "startMs": 1606,
+              "endMs": 2862
+            },
+            {
+              "text": "ஓடி",
+              "startMs": 2862,
+              "endMs": 4048
+            },
+            {
+              "text": "வா,",
+              "startMs": 4048,
+              "endMs": 5303
+            }
+          ]
+        },
+        {
+          "text": "நில்லாமல் ஓடி வா.",
+          "startMs": 5523,
+          "endMs": 9710,
+          "words": [
+            {
+              "text": "நில்லாமல்",
+              "startMs": 5523,
+              "endMs": 7198
+            },
+            {
+              "text": "ஓடி",
+              "startMs": 7198,
+              "endMs": 8384
+            },
+            {
+              "text": "வா.",
+              "startMs": 8384,
+              "endMs": 9710
+            }
+          ]
+        },
+        {
+          "text": "மலை மீது ஏறி வா,",
+          "startMs": 9930,
+          "endMs": 14848,
+          "words": [
+            {
+              "text": "மலை",
+              "startMs": 9930,
+              "endMs": 11185
+            },
+            {
+              "text": "மீது",
+              "startMs": 11185,
+              "endMs": 12441
+            },
+            {
+              "text": "ஏறி",
+              "startMs": 12441,
+              "endMs": 13662
+            },
+            {
+              "text": "வா,",
+              "startMs": 13662,
+              "endMs": 14848
+            }
+          ]
+        },
+        {
+          "text": "மல்லிகைப் பூ கொண்டு வா!",
+          "startMs": 15068,
+          "endMs": 19882,
+          "words": [
+            {
+              "text": "மல்லிகைப்",
+              "startMs": 15068,
+              "endMs": 16568
+            },
+            {
+              "text": "பூ",
+              "startMs": 16568,
+              "endMs": 17231
+            },
+            {
+              "text": "கொண்டு",
+              "startMs": 17231,
+              "endMs": 18347
+            },
+            {
+              "text": "வா!",
+              "startMs": 18347,
+              "endMs": 19882
+            }
+          ]
+        }
+      ]
+    },
+    "ta_aanai_aanai": {
+      "language": "ta",
+      "audioAsset": "audio/rhymes/ta_aanai_aanai.wav",
+      "durationMs": 21026,
+      "lines": [
+        {
+          "text": "ஆனை ஆனை அழகர் யானை,",
+          "startMs": 350,
+          "endMs": 5634,
+          "words": [
+            {
+              "text": "ஆனை",
+              "startMs": 350,
+              "endMs": 1645
+            },
+            {
+              "text": "ஆனை",
+              "startMs": 1645,
+              "endMs": 2941
+            },
+            {
+              "text": "அழகர்",
+              "startMs": 2941,
+              "endMs": 4134
+            },
+            {
+              "text": "யானை,",
+              "startMs": 4134,
+              "endMs": 5634
+            }
+          ]
+        },
+        {
+          "text": "அசைந்து வரும் பெரிய யானை.",
+          "startMs": 5854,
+          "endMs": 10865,
+          "words": [
+            {
+              "text": "அசைந்து",
+              "startMs": 5854,
+              "endMs": 7593
+            },
+            {
+              "text": "வரும்",
+              "startMs": 7593,
+              "endMs": 8752
+            },
+            {
+              "text": "பெரிய",
+              "startMs": 8752,
+              "endMs": 9843
+            },
+            {
+              "text": "யானை.",
+              "startMs": 9843,
+              "endMs": 10865
+            }
+          ]
+        },
+        {
+          "text": "காதைப் பார் முறம் போல,",
+          "startMs": 11085,
+          "endMs": 15347,
+          "words": [
+            {
+              "text": "காதைப்",
+              "startMs": 11085,
+              "endMs": 12313
+            },
+            {
+              "text": "பார்",
+              "startMs": 12313,
+              "endMs": 13063
+            },
+            {
+              "text": "முறம்",
+              "startMs": 13063,
+              "endMs": 14256
+            },
+            {
+              "text": "போல,",
+              "startMs": 14256,
+              "endMs": 15347
+            }
+          ]
+        },
+        {
+          "text": "கால்களைப் பார் தூண் போல!",
+          "startMs": 15567,
+          "endMs": 20476,
+          "words": [
+            {
+              "text": "கால்களைப்",
+              "startMs": 15567,
+              "endMs": 17203
+            },
+            {
+              "text": "பார்",
+              "startMs": 17203,
+              "endMs": 17885
+            },
+            {
+              "text": "தூண்",
+              "startMs": 17885,
+              "endMs": 19044
+            },
+            {
+              "text": "போல!",
+              "startMs": 19044,
+              "endMs": 20476
+            }
+          ]
+        }
+      ]
+    },
+    "ta_kai_veesamma": {
+      "language": "ta",
+      "audioAsset": "audio/rhymes/ta_kai_veesamma.wav",
+      "durationMs": 20039,
+      "lines": [
+        {
+          "text": "கை வீசம்மா கை வீசு,",
+          "startMs": 350,
+          "endMs": 4371,
+          "words": [
+            {
+              "text": "கை",
+              "startMs": 350,
+              "endMs": 924
+            },
+            {
+              "text": "வீசம்மா",
+              "startMs": 924,
+              "endMs": 2424
+            },
+            {
+              "text": "கை",
+              "startMs": 2424,
+              "endMs": 2935
+            },
+            {
+              "text": "வீசு,",
+              "startMs": 2935,
+              "endMs": 4371
+            }
+          ]
+        },
+        {
+          "text": "கடைக்குப் போகலாம் கை வீசு.",
+          "startMs": 4591,
+          "endMs": 9410,
+          "words": [
+            {
+              "text": "கடைக்குப்",
+              "startMs": 4591,
+              "endMs": 5996
+            },
+            {
+              "text": "போகலாம்",
+              "startMs": 5996,
+              "endMs": 7464
+            },
+            {
+              "text": "கை",
+              "startMs": 7464,
+              "endMs": 7942
+            },
+            {
+              "text": "வீசு.",
+              "startMs": 7942,
+              "endMs": 9410
+            }
+          ]
+        },
+        {
+          "text": "மிட்டாய் வாங்கலாம் கை வீசு,",
+          "startMs": 9630,
+          "endMs": 14130,
+          "words": [
+            {
+              "text": "மிட்டாய்",
+              "startMs": 9630,
+              "endMs": 10747
+            },
+            {
+              "text": "வாங்கலாம்",
+              "startMs": 10747,
+              "endMs": 12247
+            },
+            {
+              "text": "கை",
+              "startMs": 12247,
+              "endMs": 12758
+            },
+            {
+              "text": "வீசு,",
+              "startMs": 12758,
+              "endMs": 14130
+            }
+          ]
+        },
+        {
+          "text": "மெதுவாய்த் தின்னலாம் கை வீசு!",
+          "startMs": 14350,
+          "endMs": 19489,
+          "words": [
+            {
+              "text": "மெதுவாய்த்",
+              "startMs": 14350,
+              "endMs": 15787
+            },
+            {
+              "text": "தின்னலாம்",
+              "startMs": 15787,
+              "endMs": 17223
+            },
+            {
+              "text": "கை",
+              "startMs": 17223,
+              "endMs": 17733
+            },
+            {
+              "text": "வீசு!",
+              "startMs": 17733,
+              "endMs": 19489
+            }
+          ]
+        }
+      ]
+    },
+    "ta_mazhaiye": {
+      "language": "ta",
+      "audioAsset": "audio/rhymes/ta_mazhaiye.wav",
+      "durationMs": 19627,
+      "lines": [
+        {
+          "text": "மழையே மழையே வா வா,",
+          "startMs": 350,
+          "endMs": 5350,
+          "words": [
+            {
+              "text": "மழையே",
+              "startMs": 350,
+              "endMs": 2017
+            },
+            {
+              "text": "மழையே",
+              "startMs": 2017,
+              "endMs": 3683
+            },
+            {
+              "text": "வா",
+              "startMs": 3683,
+              "endMs": 4350
+            },
+            {
+              "text": "வா,",
+              "startMs": 4350,
+              "endMs": 5350
+            }
+          ]
+        },
+        {
+          "text": "மல்லிகைப் பூப் போல வா.",
+          "startMs": 5570,
+          "endMs": 10037,
+          "words": [
+            {
+              "text": "மல்லிகைப்",
+              "startMs": 5570,
+              "endMs": 7070
+            },
+            {
+              "text": "பூப்",
+              "startMs": 7070,
+              "endMs": 7703
+            },
+            {
+              "text": "போல",
+              "startMs": 7703,
+              "endMs": 8837
+            },
+            {
+              "text": "வா.",
+              "startMs": 8837,
+              "endMs": 10037
+            }
+          ]
+        },
+        {
+          "text": "சின்னக் குளம் நிறைய வா,",
+          "startMs": 10257,
+          "endMs": 14657,
+          "words": [
+            {
+              "text": "சின்னக்",
+              "startMs": 10257,
+              "endMs": 11390
+            },
+            {
+              "text": "குளம்",
+              "startMs": 11390,
+              "endMs": 12523
+            },
+            {
+              "text": "நிறைய",
+              "startMs": 12523,
+              "endMs": 13657
+            },
+            {
+              "text": "வா,",
+              "startMs": 13657,
+              "endMs": 14657
+            }
+          ]
+        },
+        {
+          "text": "மகிழ்ச்சியுடன் ஆடலாம் வா!",
+          "startMs": 14877,
+          "endMs": 19077,
+          "words": [
+            {
+              "text": "மகிழ்ச்சியுடன்",
+              "startMs": 14877,
+              "endMs": 16610
+            },
+            {
+              "text": "ஆடலாம்",
+              "startMs": 16610,
+              "endMs": 17677
+            },
+            {
+              "text": "வா!",
+              "startMs": 17677,
+              "endMs": 19077
+            }
+          ]
+        }
+      ]
+    },
+    "ta_kaakkaa": {
+      "language": "ta",
+      "audioAsset": "audio/rhymes/ta_kaakkaa.wav",
+      "durationMs": 18315,
+      "lines": [
+        {
+          "text": "காக்கா காக்கா கரைந்திடு,",
+          "startMs": 350,
+          "endMs": 4754,
+          "words": [
+            {
+              "text": "காக்கா",
+              "startMs": 350,
+              "endMs": 1627
+            },
+            {
+              "text": "காக்கா",
+              "startMs": 1627,
+              "endMs": 2903
+            },
+            {
+              "text": "கரைந்திடு,",
+              "startMs": 2903,
+              "endMs": 4754
+            }
+          ]
+        },
+        {
+          "text": "கண்ணா வா என்று அழைத்திடு.",
+          "startMs": 4974,
+          "endMs": 9123,
+          "words": [
+            {
+              "text": "கண்ணா",
+              "startMs": 4974,
+              "endMs": 6123
+            },
+            {
+              "text": "வா",
+              "startMs": 6123,
+              "endMs": 6761
+            },
+            {
+              "text": "என்று",
+              "startMs": 6761,
+              "endMs": 7783
+            },
+            {
+              "text": "அழைத்திடு.",
+              "startMs": 7783,
+              "endMs": 9123
+            }
+          ]
+        },
+        {
+          "text": "சின்ன வடை எடுத்து வா,",
+          "startMs": 9343,
+          "endMs": 13428,
+          "words": [
+            {
+              "text": "சின்ன",
+              "startMs": 9343,
+              "endMs": 10428
+            },
+            {
+              "text": "வடை",
+              "startMs": 10428,
+              "endMs": 11513
+            },
+            {
+              "text": "எடுத்து",
+              "startMs": 11513,
+              "endMs": 12535
+            },
+            {
+              "text": "வா,",
+              "startMs": 12535,
+              "endMs": 13428
+            }
+          ]
+        },
+        {
+          "text": "நண்பர்களோடு பகிர்ந்து உண்!",
+          "startMs": 13648,
+          "endMs": 17765,
+          "words": [
+            {
+              "text": "நண்பர்களோடு",
+              "startMs": 13648,
+              "endMs": 15372
+            },
+            {
+              "text": "பகிர்ந்து",
+              "startMs": 15372,
+              "endMs": 16425
+            },
+            {
+              "text": "உண்!",
+              "startMs": 16425,
+              "endMs": 17765
+            }
+          ]
+        }
+      ]
+    },
+    "ta_amma_inge": {
+      "language": "ta",
+      "audioAsset": "audio/rhymes/ta_amma_inge.wav",
+      "durationMs": 18981,
+      "lines": [
+        {
+          "text": "அம்மா இங்கே வா வா,",
+          "startMs": 350,
+          "endMs": 4782,
+          "words": [
+            {
+              "text": "அம்மா",
+              "startMs": 350,
+              "endMs": 1714
+            },
+            {
+              "text": "இங்கே",
+              "startMs": 1714,
+              "endMs": 2941
+            },
+            {
+              "text": "வா",
+              "startMs": 2941,
+              "endMs": 3691
+            },
+            {
+              "text": "வா,",
+              "startMs": 3691,
+              "endMs": 4782
+            }
+          ]
+        },
+        {
+          "text": "ஆசை முத்தம் தா தா.",
+          "startMs": 5002,
+          "endMs": 9434,
+          "words": [
+            {
+              "text": "ஆசை",
+              "startMs": 5002,
+              "endMs": 6229
+            },
+            {
+              "text": "முத்தம்",
+              "startMs": 6229,
+              "endMs": 7456
+            },
+            {
+              "text": "தா",
+              "startMs": 7456,
+              "endMs": 8206
+            },
+            {
+              "text": "தா.",
+              "startMs": 8206,
+              "endMs": 9434
+            }
+          ]
+        },
+        {
+          "text": "இலையில் சோறு போட்டு,",
+          "startMs": 9654,
+          "endMs": 13881,
+          "words": [
+            {
+              "text": "இலையில்",
+              "startMs": 9654,
+              "endMs": 11290
+            },
+            {
+              "text": "சோறு",
+              "startMs": 11290,
+              "endMs": 12517
+            },
+            {
+              "text": "போட்டு,",
+              "startMs": 12517,
+              "endMs": 13881
+            }
+          ]
+        },
+        {
+          "text": "ஈயைத் தூர ஓட்டு!",
+          "startMs": 14101,
+          "endMs": 18430,
+          "words": [
+            {
+              "text": "ஈயைத்",
+              "startMs": 14101,
+              "endMs": 15294
+            },
+            {
+              "text": "தூர",
+              "startMs": 15294,
+              "endMs": 16453
+            },
+            {
+              "text": "ஓட்டு!",
+              "startMs": 16453,
+              "endMs": 18430
+            }
+          ]
+        }
+      ]
+    },
+    "ta_saainthaadamma": {
+      "language": "ta",
+      "audioAsset": "audio/rhymes/ta_saainthaadamma.wav",
+      "durationMs": 18593,
+      "lines": [
+        {
+          "text": "சாய்ந்தாடம்மா சாய்ந்தாடு,",
+          "startMs": 350,
+          "endMs": 4683,
+          "words": [
+            {
+              "text": "சாய்ந்தாடம்மா",
+              "startMs": 350,
+              "endMs": 2550
+            },
+            {
+              "text": "சாய்ந்தாடு,",
+              "startMs": 2550,
+              "endMs": 4683
+            }
+          ]
+        },
+        {
+          "text": "சாயக் கிளியே சாய்ந்தாடு.",
+          "startMs": 4903,
+          "endMs": 9370,
+          "words": [
+            {
+              "text": "சாயக்",
+              "startMs": 4903,
+              "endMs": 6070
+            },
+            {
+              "text": "கிளியே",
+              "startMs": 6070,
+              "endMs": 7203
+            },
+            {
+              "text": "சாய்ந்தாடு.",
+              "startMs": 7203,
+              "endMs": 9370
+            }
+          ]
+        },
+        {
+          "text": "பூங்காற்றில் மெல்ல ஆடு,",
+          "startMs": 9590,
+          "endMs": 13557,
+          "words": [
+            {
+              "text": "பூங்காற்றில்",
+              "startMs": 9590,
+              "endMs": 11290
+            },
+            {
+              "text": "மெல்ல",
+              "startMs": 11290,
+              "endMs": 12423
+            },
+            {
+              "text": "ஆடு,",
+              "startMs": 12423,
+              "endMs": 13557
+            }
+          ]
+        },
+        {
+          "text": "பாட்டுப் பாடி மகிழ்ந்தாடு!",
+          "startMs": 13777,
+          "endMs": 18043,
+          "words": [
+            {
+              "text": "பாட்டுப்",
+              "startMs": 13777,
+              "endMs": 14910
+            },
+            {
+              "text": "பாடி",
+              "startMs": 14910,
+              "endMs": 16043
+            },
+            {
+              "text": "மகிழ்ந்தாடு!",
+              "startMs": 16043,
+              "endMs": 18043
+            }
+          ]
+        }
+      ]
+    },
+    "ta_dosaiyamma": {
+      "language": "ta",
+      "audioAsset": "audio/rhymes/ta_dosaiyamma.wav",
+      "durationMs": 15274,
+      "lines": [
+        {
+          "text": "தோசையம்மா தோசை,",
+          "startMs": 350,
+          "endMs": 3717,
+          "words": [
+            {
+              "text": "தோசையம்மா",
+              "startMs": 350,
+              "endMs": 2309
+            },
+            {
+              "text": "தோசை,",
+              "startMs": 2309,
+              "endMs": 3717
+            }
+          ]
+        },
+        {
+          "text": "அம்மா சுட்ட தோசை.",
+          "startMs": 3937,
+          "endMs": 7550,
+          "words": [
+            {
+              "text": "அம்மா",
+              "startMs": 3937,
+              "endMs": 4978
+            },
+            {
+              "text": "சுட்ட",
+              "startMs": 4978,
+              "endMs": 6019
+            },
+            {
+              "text": "தோசை.",
+              "startMs": 6019,
+              "endMs": 7550
+            }
+          ]
+        },
+        {
+          "text": "அரிசி மாவு உளுந்து மாவு,",
+          "startMs": 7770,
+          "endMs": 11198,
+          "words": [
+            {
+              "text": "அரிசி",
+              "startMs": 7770,
+              "endMs": 8627
+            },
+            {
+              "text": "மாவு",
+              "startMs": 8627,
+              "endMs": 9545
+            },
+            {
+              "text": "உளுந்து",
+              "startMs": 9545,
+              "endMs": 10402
+            },
+            {
+              "text": "மாவு,",
+              "startMs": 10402,
+              "endMs": 11198
+            }
+          ]
+        },
+        {
+          "text": "கலந்து சுட்ட தோசை!",
+          "startMs": 11418,
+          "endMs": 14724,
+          "words": [
+            {
+              "text": "கலந்து",
+              "startMs": 11418,
+              "endMs": 12398
+            },
+            {
+              "text": "சுட்ட",
+              "startMs": 12398,
+              "endMs": 13377
+            },
+            {
+              "text": "தோசை!",
+              "startMs": 13377,
+              "endMs": 14724
+            }
+          ]
+        }
+      ]
+    },
+    "ta_pattam": {
+      "language": "ta",
+      "audioAsset": "audio/rhymes/ta_pattam.wav",
+      "durationMs": 17654,
+      "lines": [
+        {
+          "text": "பட்டம் பட்டம் பறக்குது,",
+          "startMs": 350,
+          "endMs": 4413,
+          "words": [
+            {
+              "text": "பட்டம்",
+              "startMs": 350,
+              "endMs": 1475
+            },
+            {
+              "text": "பட்டம்",
+              "startMs": 1475,
+              "endMs": 2600
+            },
+            {
+              "text": "பறக்குது,",
+              "startMs": 2600,
+              "endMs": 4413
+            }
+          ]
+        },
+        {
+          "text": "வானில் உயரே மிதக்குது.",
+          "startMs": 4632,
+          "endMs": 8758,
+          "words": [
+            {
+              "text": "வானில்",
+              "startMs": 4632,
+              "endMs": 5757
+            },
+            {
+              "text": "உயரே",
+              "startMs": 5757,
+              "endMs": 6820
+            },
+            {
+              "text": "மிதக்குது.",
+              "startMs": 6820,
+              "endMs": 8758
+            }
+          ]
+        },
+        {
+          "text": "வண்ண வால்கள் ஆடுது,",
+          "startMs": 8978,
+          "endMs": 13040,
+          "words": [
+            {
+              "text": "வண்ண",
+              "startMs": 8978,
+              "endMs": 10103
+            },
+            {
+              "text": "வால்கள்",
+              "startMs": 10103,
+              "endMs": 11228
+            },
+            {
+              "text": "ஆடுது,",
+              "startMs": 11228,
+              "endMs": 13040
+            }
+          ]
+        },
+        {
+          "text": "காற்றில் மகிழ்ந்து பாடுது!",
+          "startMs": 13260,
+          "endMs": 17104,
+          "words": [
+            {
+              "text": "காற்றில்",
+              "startMs": 13260,
+              "endMs": 14323
+            },
+            {
+              "text": "மகிழ்ந்து",
+              "startMs": 14323,
+              "endMs": 15323
+            },
+            {
+              "text": "பாடுது!",
+              "startMs": 15323,
+              "endMs": 17104
+            }
+          ]
+        }
+      ]
+    },
+    "ta_poonaikku_meesai": {
+      "language": "ta",
+      "audioAsset": "audio/rhymes/ta_poonaikku_meesai.wav",
+      "durationMs": 18498,
+      "lines": [
+        {
+          "text": "பூனைக்கு மீசை இருக்குது,",
+          "startMs": 350,
+          "endMs": 4725,
+          "words": [
+            {
+              "text": "பூனைக்கு",
+              "startMs": 350,
+              "endMs": 1881
+            },
+            {
+              "text": "மீசை",
+              "startMs": 1881,
+              "endMs": 2975
+            },
+            {
+              "text": "இருக்குது,",
+              "startMs": 2975,
+              "endMs": 4725
+            }
+          ]
+        },
+        {
+          "text": "மியாவ் மியாவ் என்று கத்துது.",
+          "startMs": 4945,
+          "endMs": 8945,
+          "words": [
+            {
+              "text": "மியாவ்",
+              "startMs": 4945,
+              "endMs": 5507
+            },
+            {
+              "text": "மியாவ்",
+              "startMs": 5507,
+              "endMs": 6070
+            },
+            {
+              "text": "என்று",
+              "startMs": 6070,
+              "endMs": 7070
+            },
+            {
+              "text": "கத்துது.",
+              "startMs": 7070,
+              "endMs": 8945
+            }
+          ]
+        },
+        {
+          "text": "பால் கிண்ணம் பார்த்ததும் ஓடி வரும்,",
+          "startMs": 9165,
+          "endMs": 13415,
+          "words": [
+            {
+              "text": "பால்",
+              "startMs": 9165,
+              "endMs": 9665
+            },
+            {
+              "text": "கிண்ணம்",
+              "startMs": 9665,
+              "endMs": 10665
+            },
+            {
+              "text": "பார்த்ததும்",
+              "startMs": 10665,
+              "endMs": 11665
+            },
+            {
+              "text": "ஓடி",
+              "startMs": 11665,
+              "endMs": 12665
+            },
+            {
+              "text": "வரும்,",
+              "startMs": 12665,
+              "endMs": 13415
+            }
+          ]
+        },
+        {
+          "text": "மெல்ல மெதுவாய் நடித்து வரும்!",
+          "startMs": 13635,
+          "endMs": 17948,
+          "words": [
+            {
+              "text": "மெல்ல",
+              "startMs": 13635,
+              "endMs": 14635
+            },
+            {
+              "text": "மெதுவாய்",
+              "startMs": 14635,
+              "endMs": 15635
+            },
+            {
+              "text": "நடித்து",
+              "startMs": 15635,
+              "endMs": 16635
+            },
+            {
+              "text": "வரும்!",
+              "startMs": 16635,
+              "endMs": 17948
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

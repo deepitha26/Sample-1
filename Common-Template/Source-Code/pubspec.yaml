@@ -1,0 +1,42 @@
+name: rhymes_and_rhythms
+description: "Rhymes & Rhythms — a colourful, interactive bilingual (Tamil & English) nursery rhyme, animal, instrument, and rhythm learning app for toddlers aged 2-5."
+publish_to: 'none'
+version: 2.0.0+2
+
+environment:
+  sdk: ^3.14.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  cupertino_icons: ^1.0.8
+  audioplayers: ^6.8.1
+  shared_preferences: ^2.5.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/audio/rhymes/
+    - assets/audio/instruments/
+    - assets/audio/animals/
+    - assets/audio/birds/
+    - assets/images/covers/
+    - assets/data/
+    - assets/fonts/NotoSansTamil-OFL.txt
+
+  fonts:
+    - family: NotoSansTamil
+      fonts:
+        - asset: assets/fonts/NotoSansTamil-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/NotoSansTamil-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/NotoSansTamil-Bold.ttf
+          weight: 700
